@@ -1,0 +1,7 @@
+text,sentiment
+"I love this movie,  it was fantastic!",1
+"This film was terrible,  I hated it.",-1
+The plot was boring and predictable.,-1
+Great acting and wonderful story!,1
+I will not watch this again.,-1
+Highly recommended for everyone!,1
